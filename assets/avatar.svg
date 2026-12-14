@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560" role="img" aria-labelledby="title desc">
+<title id="title">Illustrated profile avatar</title><desc id="desc">A friendly illustrated young woman with dark hair and a muted rose outfit.</desc>
+<defs><linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#efc7a8"/><stop offset="1" stop-color="#d99d7f"/></linearGradient><linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b96f60"/><stop offset="1" stop-color="#854b43"/></linearGradient></defs>
+<ellipse cx="250" cy="540" rx="180" ry="22" fill="#786c5e" opacity=".13"/>
+<path d="M92 560c10-100 66-150 158-150s149 50 158 150" fill="#65745b"/>
+<path d="M145 560c7-87 44-130 105-130s99 43 105 130" fill="url(#shirt)"/>
+<path d="M178 397c10 34 34 55 72 55s63-21 72-55l-24-35h-96z" fill="url(#skin)"/>
+<path d="M123 230c-9-103 38-174 130-174 93 0 137 70 124 178l-17 145c-10 65-61 104-108 104s-99-39-109-104z" fill="#292522"/>
+<path d="M157 191c0-80 39-126 99-126 68 0 103 49 103 128v91c0 82-43 143-109 143-58 0-93-58-93-139z" fill="url(#skin)"/>
+<path d="M145 220c-17-96 22-166 106-166 73 0 125 48 121 145-27-7-48-27-63-58-27 34-83 58-164 60z" fill="#292522"/>
+<path d="M146 205c-28 16-33 66-17 107l17 22zM356 199c29 17 33 66 17 107l-17 24z" fill="#292522"/>
+<path d="M185 245c13-10 29-10 42 0M273 245c13-10 29-10 42 0" fill="none" stroke="#49352f" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="207" cy="267" rx="6" ry="8" fill="#332a27"/><ellipse cx="293" cy="267" rx="6" ry="8" fill="#332a27"/>
+<path d="M245 270c-4 19-10 31-5 36 4 4 10 4 15 1" fill="none" stroke="#bd8067" stroke-width="4" stroke-linecap="round"/>
+<path d="M220 332c19 16 42 16 61 0" fill="none" stroke="#9e514e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="179" cy="301" r="13" fill="#e99d91" opacity=".28"/><circle cx="320" cy="301" r="13" fill="#e99d91" opacity=".28"/>
+<path d="M145 225c-15 69-12 164 28 212-49-9-80-71-79-142 1-64 12-112 51-148zM352 218c20 64 14 164-23 216 49-14 74-74 72-142-2-64-13-110-49-143z" fill="#292522"/>
+<path d="M177 420c20 21 44 32 73 32s54-11 73-32l31 27c-22 45-60 69-104 69s-82-24-104-69z" fill="#f0d4c2"/>
+<path d="M190 444l60 65 60-65 22 116H168z" fill="url(#shirt)"/>
+</svg>
